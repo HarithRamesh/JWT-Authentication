@@ -1,0 +1,25 @@
+GET http://localhost:2000/posts
+Authorization: Bearer yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiRGhlZXJ1IiwiaWF0IjoxNzU2OTE0Mjk0fQ.0pueoU8wwk-DJHGC1M9qdp_85BjleiXYUyPL5XEoTjs
+
+####
+POST http://localhost:4000/login
+Content-Type: application/json
+
+{
+  "username": "Dheeru"
+}
+
+####
+POST http://localhost:4000/token
+Content-Type: application/json
+
+{ 
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiRGhlZXJ1IiwiaWF0IjoxNzU2OTE0Mjk0fQ.0pueoU8wwk-DJHGC1M9qdp_85BjleiXYUyPL5XEoTjs"
+}
+
+###
+DELETE http://localhost:4000/logout
+Content-Type: application/json
+{ 
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiRGhlZXJ1IiwiaWF0IjoxNzU2OTE0Mjk0fQ.0pueoU8wwk-DJHGC1M9qdp_85BjleiXYUyPL5XEoTjs"
+}
